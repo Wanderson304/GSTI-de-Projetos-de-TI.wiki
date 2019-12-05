@@ -3,4 +3,5 @@
 
 1 - [Entenda a diferença entre projetos, programas e portfólios](https://artia.com/blog/entenda-a-diferenca-entre-projetos-programas-e-portfolios/) <br>
 2 - [Gestão de Programas – O que é necessário para gerir múltiplos projetos?](https://www.gp4us.com.br/gestao-de-programas/) <br>
+3 - [Produtividade nas alturas com softwares de gerenciamento de projetos](https://pluga.co/blog/gestao-empresarial/software-de-gerenciamento-de-projetos/) <br>
 
