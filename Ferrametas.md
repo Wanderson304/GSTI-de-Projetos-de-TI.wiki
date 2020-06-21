@@ -3,7 +3,6 @@ Ferramentas
 
 [MS Project](https://products.office.com/pt-br/project/project-management) <br>
 [Jira](https://www.atlassian.com/br/software/jira) <br>
-[Trello](https://trello.com/) <br>
 
 **Curso Trello** <br>
 1 - [Trello passo-a-passo](https://www.udemy.com/course/trello-passo-a-passo/) <br>
