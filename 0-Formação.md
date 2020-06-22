@@ -8,3 +8,4 @@
 4 - [PDCA na prática COMPLETO + Bônus + 26 Downloads ](https://www.udemy.com/course/ciclo-pdca-para-iniciantes/) <br>
 5 - [Gestão Ágil com Scrum COMPLETO + 3 Cursos BÔNUS](https://www.udemy.com/course/gestao-projetos-agile-scrum-completo/) <br> 
 6 - [Mini-MBA Gestão de Projetos e Certificação PMP - 2020 ](https://www.udemy.com/course/mini-mba-gestao-de-projetos-e-preparatorio-pmp/) <br>
+7 - [Pacote Gerente de Projetos p/ PMO - 5 Cursos](https://www.udemy.com/course/projectpmo/) <br>
