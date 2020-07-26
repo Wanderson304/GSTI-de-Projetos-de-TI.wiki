@@ -14,5 +14,9 @@ No grupo de processo **Planejamento** é criado o orçamento de trabalho <br>
 
 [SAIBA MAIS](https://www.euax.com.br/2018/12/gerenciamento-escopo-do-projeto/#:~:text=Gerenciamento%20de%20Escopo%20%C3%A9%20o,o%20necess%C3%A1rio%2C%20para%20ter%20sucesso.) <br>
 
+**GERENCIAMENTO DO TEMPO** <br>
+
+[SAIBA MAIS](https://www.projectbuilder.com.br/blog/gerenciamento-de-tempo-pmbok/) <br>
+
 
 
