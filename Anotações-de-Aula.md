@@ -18,5 +18,9 @@ No grupo de processo **Planejamento** é criado o orçamento de trabalho <br>
 
 [SAIBA MAIS](https://www.projectbuilder.com.br/blog/gerenciamento-de-tempo-pmbok/) <br>
 
+**GERENCIAMENTO DOS CUSTOS** <br>
+
+[SAIBA MAIS](https://www.euax.com.br/2019/02/gerenciamento-de-custos-em-projetos/) <br>
+
 
 
