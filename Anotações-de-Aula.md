@@ -22,5 +22,8 @@ No grupo de processo **Planejamento** é criado o orçamento de trabalho <br>
 
 [SAIBA MAIS](https://www.euax.com.br/2019/02/gerenciamento-de-custos-em-projetos/) <br>
 
+**GERENCIAMANETO DA QUALIDADE** <br>
+
+[SAIBA MAIS](https://www.euax.com.br/2015/12/gestao-da-qualidade-em-gestao-de-projetos/) <br>
 
 
