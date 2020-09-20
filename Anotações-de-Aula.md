@@ -30,4 +30,8 @@ No grupo de processo **Planejamento** é criado o orçamento de trabalho <br>
 
 [SAIBA MAIS](https://escritoriodeprojetos.com.br/gerenciamento-dos-recursos-humanos-do-projeto) <br>
 
+**GERENCIAMENTO DE COMUNICAÇÕES**
+
+[SAIBA MAIS](https://www.euax.com.br/2019/05/gerenciamento-da-comunicacao/) <br>
+
 
