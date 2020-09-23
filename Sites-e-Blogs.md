@@ -5,4 +5,5 @@
 [Projectlab](https://www.projectlab.com.br/) <br>
 [Projectbuilder](https://www.projectbuilder.com.br/) <br>
 [PMISP](https://pmisp.org.br/) <br>
+[Academia do Project](https://www.academiadoproject.com.br/) <br>
  
