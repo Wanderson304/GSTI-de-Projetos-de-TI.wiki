@@ -34,4 +34,10 @@ No grupo de processo **Planejamento** é criado o orçamento de trabalho <br>
 
 [SAIBA MAIS](https://www.euax.com.br/2019/05/gerenciamento-da-comunicacao/) <br>
 
+**GERENCIAMENTO DE RISCOS**
+
+[SAIBA MAIS](https://www.euax.com.br/2018/02/importancia-do-gerenciamento-de-riscos/) <br>
+
+
+
 
