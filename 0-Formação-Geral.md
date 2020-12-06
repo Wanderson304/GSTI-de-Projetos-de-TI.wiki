@@ -9,3 +9,4 @@
 5 - [Gestão Ágil com Scrum COMPLETO + 3 Cursos BÔNUS](https://www.udemy.com/course/gestao-projetos-agile-scrum-completo/) <br> 
 6 - [Mini-MBA Gestão de Projetos e Certificação PMP - 2020 ](https://www.udemy.com/course/mini-mba-gestao-de-projetos-e-preparatorio-pmp/) <br>
 7 - [Pacote Gerente de Projetos p/ PMO - 5 Cursos](https://www.udemy.com/course/projectpmo/) <br>
+8 - [Azure Boards : Gerenciamento de Projetos com Azure DevOps](https://www.udemy.com/course/azureboards/) <br>
