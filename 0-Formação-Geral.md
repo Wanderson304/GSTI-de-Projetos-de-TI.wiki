@@ -3,7 +3,7 @@
 **Formação**
 
 1 - [Formação em Gerenciamento de Projetos](https://www.udemy.com/course/formacao-em-gerenciamento-de-projetos/) - OK<br>
-2 - [MS Project 2013: Do Básico ao Avançado](https://www.udemy.com/course/project-2013/) <br>
+2 - [MS Project 2013: Do Básico ao Avançado](https://www.udemy.com/course/project-2013/) - ...<br>
 3 - [Gestão de Projetos - Avançado ](https://www.udemy.com/course/preparatorio-pmp-project-management-professional/) <br>
 4 - [PDCA na prática COMPLETO + Bônus + 26 Downloads ](https://www.udemy.com/course/ciclo-pdca-para-iniciantes/) <br>
 5 - [Gestão Ágil com Scrum COMPLETO + 3 Cursos BÔNUS](https://www.udemy.com/course/gestao-projetos-agile-scrum-completo/) <br> 
