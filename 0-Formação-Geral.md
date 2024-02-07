@@ -10,3 +10,4 @@
 6 - [Mini-MBA Gestão de Projetos e Certificação PMP - 2020 ](https://www.udemy.com/course/mini-mba-gestao-de-projetos-e-preparatorio-pmp/) <br>
 7 - [Pacote Gerente de Projetos p/ PMO - 5 Cursos](https://www.udemy.com/course/projectpmo/) <br>
 8 - [Azure Boards : Gerenciamento de Projetos com Azure DevOps](https://www.udemy.com/course/azureboards/) <br>
+9 - [Planejamento e Gestão de Projetos COMPLETO + 5 cursos Extras](https://www.udemy.com/course/planejamento-gestao-de-projetos-tradicional-pmi-completo/) <br>
