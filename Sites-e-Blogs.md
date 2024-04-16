@@ -7,5 +7,6 @@
 [Projectlab](https://www.projectlab.com.br/) <br>
 [Projectbuilder](https://www.projectbuilder.com.br/) <br>
 [Academia do Project](https://www.academiadoproject.com.br/) <br>
+[Rafael Santos - MVP](https://www.youtube.com/@RaphaelSantosNet) - [[Canal Youtube - TOP]]<br>
 
  
