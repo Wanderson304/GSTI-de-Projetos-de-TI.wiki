@@ -14,3 +14,7 @@
 7 - [Pacote Gerente de Projetos p/ PMO - 5 Cursos](https://www.udemy.com/course/projectpmo/) <br>
 8 - [Azure Boards : Gerenciamento de Projetos com Azure DevOps](https://www.udemy.com/course/azureboards/) <br>
 9 - [Planejamento e Gestão de Projetos COMPLETO + 5 cursos Extras](https://www.udemy.com/course/planejamento-gestao-de-projetos-tradicional-pmi-completo/) <br>
+
+*Administrando o Project Online** 
+
+[Administrando o Project Online](https://www.youtube.com/watch?v=esbQg2uz7CU&list=PLHzrAtk7JoVSLua9fTM36kmhBNt-eIf1k&index=6) <br>
