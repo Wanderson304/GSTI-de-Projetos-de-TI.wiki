@@ -5,10 +5,17 @@
 
 **Apresentações - PowerPoint**
 
+[Power Point Tutorial: melhorando slide de dados executivo (diretoria)](https://www.youtube.com/watch?v=AbXGjtoaE9M) <br>
+[Power Point TUTORIAL: MELHOR APRESENTAÇÃO ACADÊMICA E PROFISSIONAL QUE VOCÊ JÁ VIU](https://www.youtube.com/watch?v=jx88jpnvOGI) <br>
+[Slide incrível com vidro desfocado para você arrasar na sua próxima apresentação](https://www.youtube.com/watch?v=NAzCBtjcA6g) <br>
+[Maratona de Slider em PowerPoint](https://www.youtube.com/playlist?list=PL6OEUipU7xC7vCVVaOFikOjVqf1BhTVR0) <br>
+
 [Curso PPT Play](https://curso.pptplay.com.br/) <br>
 
 **Sites e Blogs**
 
+[TechEnfim]https://www.youtube.com/@TechEnfim) <br>
+[GrandePPT](https://www.youtube.com/@GrandePPT) <br>
 [PPT Play](https://www.instagram.com/pptplay/#) <br>
 
 
