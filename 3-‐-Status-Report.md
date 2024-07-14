@@ -7,6 +7,8 @@
 
 [COMO CRIAR UMA APRESENTAÇÃO NO POWERPOINT - APRENDA O PASSO A PASSO](https://www.youtube.com/watch?v=kKrc4ST4R2k) <br>
 [APRESENTAÇÃO ESTILO NETFLIX NO POWERPOINT! APRENDA O PASSO A PASSO!](https://www.youtube.com/watch?v=PfmelgdGBLE) <br>
+[AULÃO DE POWERPOINT e Estratégia de Apresentações](https://www.youtube.com/watch?v=1g3aG17SQzY) <br>
+
 [Power Point Tutorial: melhorando slide de dados executivo (diretoria)](https://www.youtube.com/watch?v=AbXGjtoaE9M) <br>
 [Power Point TUTORIAL: MELHOR APRESENTAÇÃO ACADÊMICA E PROFISSIONAL QUE VOCÊ JÁ VIU](https://www.youtube.com/watch?v=jx88jpnvOGI) <br>
 [Slide incrível com vidro desfocado para você arrasar na sua próxima apresentação](https://www.youtube.com/watch?v=NAzCBtjcA6g) <br>
