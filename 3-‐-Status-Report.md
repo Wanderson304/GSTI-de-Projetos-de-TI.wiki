@@ -5,6 +5,7 @@
 
 **Apresentações - PowerPoint**
 
+[COMO CRIAR UMA APRESENTAÇÃO NO POWERPOINT - APRENDA O PASSO A PASSO](https://www.youtube.com/watch?v=kKrc4ST4R2k) <br>
 [Power Point Tutorial: melhorando slide de dados executivo (diretoria)](https://www.youtube.com/watch?v=AbXGjtoaE9M) <br>
 [Power Point TUTORIAL: MELHOR APRESENTAÇÃO ACADÊMICA E PROFISSIONAL QUE VOCÊ JÁ VIU](https://www.youtube.com/watch?v=jx88jpnvOGI) <br>
 [Slide incrível com vidro desfocado para você arrasar na sua próxima apresentação](https://www.youtube.com/watch?v=NAzCBtjcA6g) <br>
@@ -14,6 +15,7 @@
 
 **Sites e Blogs**
 
+[PPT Play](https://www.youtube.com/@pptplay) <br>
 [TechEnfim]https://www.youtube.com/@TechEnfim) <br>
 [GrandePPT](https://www.youtube.com/@GrandePPT) <br>
 [PPT Play](https://www.instagram.com/pptplay/#) <br>
