@@ -1,6 +1,6 @@
-
-
 **Formação**
+
+Associado a []() <br>
 
 1.1 - [Formação em Gerenciamento de Projetos](https://www.udemy.com/course/formacao-em-gerenciamento-de-projetos/) - OK<br>
 2.0 - [Curso: Gestão de Projetos (PMI)](https://www.youtube.com/playlist?list=PLlj-0s81_ygLWiF8RbJGMCm8nAembmqcm) - Aula 05 - ... <br>
