@@ -2,6 +2,7 @@
 
 Associado a [Ferramentas](https://github.com/Wanderson304/GSTI-de-Projetos-de-TI/wiki/Ferrametas) <br>
 Associado a [Engenharia de Software](https://github.com/Wanderson304/Engenharia-de-Software-Ageis/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
+
 [Anotações](https://encurtador.com.br/6FdfH) <br>
 
 1.1 - [Formação em Gerenciamento de Projetos](https://www.udemy.com/course/formacao-em-gerenciamento-de-projetos/) - OK<br>
