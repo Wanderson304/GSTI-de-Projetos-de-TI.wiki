@@ -13,6 +13,15 @@ Ferramentas
 5 - [Gestão de Projetos com o Trello](https://www.udemy.com/course/gestao-de-projetos-com-o-trello/) <br>
 6 - [Curso de Trello 2.0: do B-A-BA ao Avançado](https://cursodetrello.com.br/?utm_campaign=versao2021&utm_medium=organico&utm_source=youtubealex&utm_content=generico) <br>
 
+**Planner**
+
+[Doc Microsoft Planner]() <br>
+
+[Projetos com o Microsoft Planner](https://www.youtube.com/watch?v=W2a-u7wlENc) <br>
+[Microsoft Planner premium](https://www.youtube.com/watch?v=5ViGVr85uIY) <br>
+[Integração Microsoft Planner & Copilot](https://www.youtube.com/watch?v=dgw3RAlhME4&list=PLHzrAtk7JoVR1QfHNySoJG_McFFfKWvjO) <br>
+[Microsoft Planner - Conheça as Vantagens Dessa Ferramenta Premium](https://www.youtube.com/watch?v=sb0Zdm9fB4g&t=206s) <br>
+
 **Outros**
 
 [Butler no Trello: Como automatizar tudo no Trello](https://www.youtube.com/watch?v=unEc3K9YK3w) <br>
