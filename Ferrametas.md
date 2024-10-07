@@ -25,6 +25,7 @@ Ferramentas
 ============================================================================== <br>
 
 [MS Project](https://products.office.com/pt-br/project/project-management) <br>
+[Microsoft Planner]() <br>
 [Jira](https://www.atlassian.com/br/software/jira) <br>
 [Monday](https://monday.com/lang/pt/?utm_source=adwordsbrand&utm_campaign=br_pt-s-brand-e-desk-monday&aw_keyword=monday&aw_match_type=e&gclid=CjwKCAjw14uVBhBEEiwAaufYx6SqNkgAm6I7458PRFh-FUATvPfDyfEnfTPoJsEqrQuzkl84PPGcQBoCs3wQAvD_BwE) <br>
 [Asana](Asana) <br>
