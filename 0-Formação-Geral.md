@@ -1,5 +1,6 @@
 **Formação**
 
+Associado a [Monday](https://github.com/Wanderson304/GSTI-Software-Colabora-o-e-App/wiki/Monday) <br>
 Associado a [Ferramentas](https://github.com/Wanderson304/GSTI-de-Projetos-de-TI/wiki/Ferrametas) <br>
 Associado a [Engenharia de Software](https://github.com/Wanderson304/Engenharia-de-Software-Ageis/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
 
@@ -17,6 +18,7 @@ Associado a [Engenharia de Software](https://github.com/Wanderson304/Engenharia-
 7 - [Pacote Gerente de Projetos p/ PMO - 5 Cursos](https://www.udemy.com/course/projectpmo/) <br>
 8 - [Azure Boards : Gerenciamento de Projetos com Azure DevOps](https://www.udemy.com/course/azureboards/) <br>
 9 - [Planejamento e Gestão de Projetos COMPLETO + 5 cursos Extras](https://www.udemy.com/course/planejamento-gestao-de-projetos-tradicional-pmi-completo/) <br>
+10 - [Indiscutivelmente o mais completo: gerenciamento de projetos, MS Project, Liderança, Negociação, GTD e SCRUM Agile](https://www.udemy.com/course/planejamento-gestao-de-projetos-tradicional-pmi-completo/?couponCode=KEEPLEARNINGBR) <br>
 
 *Administrando o Project Online** 
 
