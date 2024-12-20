@@ -9,3 +9,4 @@
 3 - [MS Project completo + Curso Extra+ Update versão 2019](https://www.udemy.com/course/ms-project-planejamento-completo/) <br>
 4 - [Microsoft Project ADVANCED: Project Management Technics 3PDU](https://www.udemy.com/course/ms_project/) <br>
 5 - [Master Microsoft Project 2016 - 6 PDUs from a PMI REP](https://www.udemy.com/course/microsoft-project-2016/) <br>
+6 - [Master Microsoft Project](https://httreinamentos.com.br/) - [[Avançado]] <br>
