@@ -3,6 +3,7 @@
 Associado a [Monday](https://github.com/Wanderson304/GSTI-Software-Colabora-o-e-App/wiki/Monday) <br>
 Associado a [Ferramentas](https://github.com/Wanderson304/GSTI-de-Projetos-de-TI/wiki/Ferrametas) <br>
 Associado a [Engenharia de Software](https://github.com/Wanderson304/Engenharia-de-Software-Ageis/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
+Associado a [Gestão da Tecnologia da Informação](https://github.com/Wanderson304/GSTI-Gestao-da-Tecnologia-da-Informacao/wiki/1.0-Forma%C3%A7%C3%A3o-ITIL-V3) <br>
 
 [Anotações](https://encurtador.com.br/6FdfH) <br>
 
