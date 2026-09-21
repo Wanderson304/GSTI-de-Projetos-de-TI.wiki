@@ -19,7 +19,7 @@ Associado a [Gestão da Tecnologia da Informação](https://github.com/Wanderson
 
 7 - [Planejamento e Gestão de Projetos COMPLETO + 5 cursos Extras](https://www.udemy.com/course/planejamento-gestao-de-projetos-tradicional-pmi-completo/) <br>
 8 - [Indiscutivelmente o mais completo: gerenciamento de projetos, MS Project, Liderança, Negociação, GTD e SCRUM Agile](https://www.udemy.com/course/planejamento-gestao-de-projetos-tradicional-pmi-completo/?couponCode=KEEPLEARNINGBR) <br>
-9 - [Workshop Gerente de Projeto de Sucesso 2.0](https://hotmart.com/pt-br/marketplace/produtos/workshop-gerente-de-projeto-de-sucesso-2-0/D93855752P) <br><br>
+9 - [Workshop Gerente de Projeto de Sucesso 2.0](https://hotmart.com/pt-br/marketplace/produtos/workshop-gerente-de-projeto-de-sucesso-2-0/D93855752P) - Em Observação <br>
 
 *Administrando o Project Online** 
 
