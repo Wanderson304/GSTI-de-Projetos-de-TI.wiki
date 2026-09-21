@@ -2,6 +2,7 @@
 
 [STATUS REPORT, ENTENDA DE UM JEITO SIMPLES COMO FAZER](https://www.youtube.com/watch?v=tpfJMy4QFcQ) <br>
 [Monitoramento e Controle - Status report](https://www.youtube.com/watch?v=ySv9cwoFt1w) <br>
+[Com Fazer Status Report em Projetos PMBOK: As Perguntas Que Todo Gestor Precisa Responder!](https://www.youtube.com/watch?v=maaZumb3xOM) <br>
 
 **Apresentações - PowerPoint**
 
