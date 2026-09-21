@@ -16,10 +16,10 @@ Associado a [Gestão da Tecnologia da Informação](https://github.com/Wanderson
 4 - [PDCA na prática COMPLETO + Bônus + 26 Downloads ](https://www.udemy.com/course/ciclo-pdca-para-iniciantes/) <br>
 5 - [Gestão Ágil com Scrum COMPLETO + 3 Cursos BÔNUS](https://www.udemy.com/course/gestao-projetos-agile-scrum-completo/) <br> 
 6 - [Mini-MBA Gestão de Projetos e Certificação PMP - 2020 ](https://www.udemy.com/course/mini-mba-gestao-de-projetos-e-preparatorio-pmp/) <br>
-7 - [Pacote Gerente de Projetos p/ PMO - 5 Cursos](https://www.udemy.com/course/projectpmo/) <br>
 
-9 - [Planejamento e Gestão de Projetos COMPLETO + 5 cursos Extras](https://www.udemy.com/course/planejamento-gestao-de-projetos-tradicional-pmi-completo/) <br>
-10 - [Indiscutivelmente o mais completo: gerenciamento de projetos, MS Project, Liderança, Negociação, GTD e SCRUM Agile](https://www.udemy.com/course/planejamento-gestao-de-projetos-tradicional-pmi-completo/?couponCode=KEEPLEARNINGBR) <br>
+7 - [Planejamento e Gestão de Projetos COMPLETO + 5 cursos Extras](https://www.udemy.com/course/planejamento-gestao-de-projetos-tradicional-pmi-completo/) <br>
+8 - [Indiscutivelmente o mais completo: gerenciamento de projetos, MS Project, Liderança, Negociação, GTD e SCRUM Agile](https://www.udemy.com/course/planejamento-gestao-de-projetos-tradicional-pmi-completo/?couponCode=KEEPLEARNINGBR) <br>
+[Workshop Gerente de Projeto de Sucesso 2.0](https://hotmart.com/pt-br/marketplace/produtos/workshop-gerente-de-projeto-de-sucesso-2-0/D93855752P) <br>
 
 *Administrando o Project Online** 
 
