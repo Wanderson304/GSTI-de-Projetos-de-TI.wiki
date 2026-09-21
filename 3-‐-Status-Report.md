@@ -4,6 +4,7 @@
 [Monitoramento e Controle - Status report](https://www.youtube.com/watch?v=ySv9cwoFt1w) <br>
 [Com Fazer Status Report em Projetos PMBOK: As Perguntas Que Todo Gestor Precisa Responder!](https://www.youtube.com/watch?v=maaZumb3xOM) <br>
 [Project Online & Power BI - Criando um Project Status Report inteligente](https://www.youtube.com/watch?v=DtCE1A0WFoU) - [[BASE]] <br>
+[One page Status Report para Gerenciamentos de Projetos 1.0](https://www.youtube.com/watch?v=VNisgHpTlu4) - Criar baseado nesse modelo <br>
 
 **Apresentações - PowerPoint**
 
