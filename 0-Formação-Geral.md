@@ -8,7 +8,7 @@ Associado a [Gestão da Tecnologia da Informação](https://github.com/Wanderson
 [Anotações](https://encurtador.com.br/6FdfH) <br>
 
 1.1 - [Formação em Gerenciamento de Projetos](https://www.udemy.com/course/formacao-em-gerenciamento-de-projetos/) - OK<br>
-2.0 - [Curso: Gestão de Projetos (PMI)](https://www.youtube.com/watch?v=PsIOcEviC78&list=PLlj-0s81_ygLWiF8RbJGMCm8nAembmqcm) - Aula 21 - ... <br>
+2.0 - [Curso: Gestão de Projetos (PMI)](https://www.youtube.com/watch?v=PsIOcEviC78&list=PLlj-0s81_ygLWiF8RbJGMCm8nAembmqcm) - Aula 22 - ... <br>
 2.1 - [Gestão de Projetos Fundamentos](https://www.youtube.com/watch?v=trhDHOC3xGw&list=PLnhUek92-enioRGAFZ9Vf_qfWt7rCR8vw) <br>
 3.1 - [Semana da Gestão de Projetos](https://www.youtube.com/watch?v=l-CIYxhu2ZU&list=PLnhUek92-enjjE6In1tOeRip6AgfKQAUK) <br>
 
