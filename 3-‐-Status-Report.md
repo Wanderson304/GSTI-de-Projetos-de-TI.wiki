@@ -5,6 +5,7 @@
 [Com Fazer Status Report em Projetos PMBOK: As Perguntas Que Todo Gestor Precisa Responder!](https://www.youtube.com/watch?v=maaZumb3xOM) <br>
 [Project Online & Power BI - Criando um Project Status Report inteligente](https://www.youtube.com/watch?v=DtCE1A0WFoU) - [[BASE]] <br>
 [One page Status Report para Gerenciamentos de Projetos 1.0](https://www.youtube.com/watch?v=VNisgHpTlu4) - Criar baseado nesse modelo <br>
+[Reunião de backlog/Sprint](https://www.youtube.com/watch?v=9wci89dhJbg&list=PLlj-0s81_ygLWiF8RbJGMCm8nAembmqcm&index=23) - [[BASE]] <br>
 
 **Apresentações - PowerPoint**
 
